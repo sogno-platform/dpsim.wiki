@@ -46,7 +46,11 @@ Make PRs to integrate the changes into the master branch. Keep the changes self-
 
 ### Final Release to GitHub
 * Go to the Releases and create a new one https://github.com/sogno-platform/dpsim/releases/new
+* Select tag label `vX.Y.Z` to create the Release from your recent tag.
 * Take the example Release Notes generated, but check consistency. It can be innacurate.
 * Activate the checkmark of "Create a discussion for this release"
 * Go to Discussions and pin it into the announcements
+
+### Promote
+* Generate social media posts
 
